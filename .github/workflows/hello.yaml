@@ -9,6 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: echo "Hello from ${COURSE}!"
+      - run: echo "${{ secrets.MY_SECRET }}"
       - run: echo "I'll list files."
       - run: ls -al
   goodbye:
